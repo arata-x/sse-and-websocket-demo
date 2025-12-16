@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>SSE</title>
+    </head>
+    <script>
+       class TimeStream extends HTMLElement {
+            connectedCallback() {
+                this.innerHTML = `<p>Waiting for time...</p>`;
+                const es = new EventSource("http://localhost:8080/sse/stream");
+                es.onmessage = (event) => {
+                    const data = JSON.parse(event.data);
+                    this.querySelector("p").textContent = data.time;
+                };
+            }
+        }
+        customElements.define("time-stream", TimeStream);
+    </script>
+    <body>
+        <h1>Hello {name}!</h1>
+        <time-stream></time-stream>
+    </body>
+</html>
