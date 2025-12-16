@@ -4,8 +4,8 @@ This project demonstrates Server-Sent Events (SSE) and WebSocket functionality i
 
 ## Features
 
-- **SSE Resource**: Real-time event streaming via `/sse` endpoint.
-- **WebSocket Chat**: Interactive chat using WebSocket at `/chat` endpoint.
+- **SSE Resource**: Real-time event streaming via `/sse/stream` endpoint.
+- **WebSocket Chat**: Interactive chat using WebSocket at `/chatEndPoint` endpoint.
 
 ## Prerequisites
 
@@ -29,7 +29,7 @@ docker run -p 8080:8080 aratax/sse-and-websocket-demo:latest
 
 ## Accessing the Application
 Access the application at:
-- SSE: http://localhost:8080/sse.html
+- SSE: http://localhost:8080/sse
 - WebSocket Chat: http://localhost:8080/websocket.html
 
 ## Resources
