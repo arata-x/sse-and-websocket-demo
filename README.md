@@ -9,7 +9,7 @@ This project demonstrates Server-Sent Events (SSE) and WebSocket functionality i
 
 ## Prerequisites
 
-- Java 21
+- Java 25
 - Maven 3.9
 - Docker (optional, for quick demo)
 
